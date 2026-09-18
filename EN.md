@@ -1,4 +1,4 @@
-# Wargame + Survival: how to play
+# 86: how to play
 
 [Languages and home page](Home)
 
@@ -6,7 +6,7 @@
 
 Cooperative survival with industry, firearms, vehicles and a dynamic war against robots. Players organise their own state, build bases, gather intelligence and command troops. KubeJS runs the enemy and records front conditions; it does not make your tactical decisions.
 
-This is a beta. Future releases may not support existing saves. Everyone needs the same pack version. Builder tools are not required for ordinary play or GM access.
+All participants need the same pack version. The host creates the shared world; players divide responsibilities such as production, logistics, reconnaissance and command.
 
 ## 2. Starting a world and surviving
 
@@ -22,11 +22,11 @@ A safe zone prevents robot spawning under the front rules, but does not make pla
 
 ## 3. Industry, supplies and troops
 
-Create and its addons support production, electricity, fuel and transport. Railways are player projects; a complete road network between every city is not guaranteed.
+Create and its addons support production, electricity, fuel and transport. Build railway lines between bases and industrial sites to move resources and supply the front.
 
 The Military Supply Crate supplies territorial defence. Its production uses Create mechanical crafting. Look up the exact pattern and ingredients in JEI/EMI; a normal crafting table does not replace that process.
 
-TaCZ supplies firearms and ammunition; Superb Warfare and addons supply vehicles and heavy weapons. Equipment requires suitable ammunition and resources. Troops and army controls are associated with Simple Enemy Mod and Combined Arms, not Combat Arms. Players determine orders, routes and assault formations using those mods.
+TaCZ supplies firearms and ammunition; Superb Warfare and addons supply vehicles and heavy weapons. Equipment requires suitable ammunition and resources. Troops and army controls are associated with Simple Enemy Mod and Combined Arms. Players determine orders, routes and assault formations using those mods.
 
 A profile title such as president or general is cosmetic RP. It does not grant GM permissions, automatically control soldiers or change server administration rights.
 
@@ -38,11 +38,11 @@ War is confined to a selected territory, with an enemy origin and safe rectangle
 
 Robots expand control from their origin. The boundary forms the front. Robot deaths reduce control, while players and recorded allied defence can push the enemy back. Unprotected areas can be retaken. Enemy rear areas are not necessarily empty.
 
-Rivers and mountain biomes hinder expansion in the current logic. This does not guarantee that every robot physically stops at a riverbank: individual movement depends on its AI.
+Rivers and mountains slow enemy expansion. Use them to strengthen defensive positions and secure bridges and crossings.
 
-The system uses loaded areas and player activity rather than simulating every distant firefight. The last defence census is a snapshot, not a promise that a garrison holds forever.
+Deploy allied soldiers to defend sectors. HQ records forces present in a sector; check its defence before sending your main force elsewhere.
 
-When a tactical zone is liberated, the director removes accounted robots in that zone. It does not remove your troops or every vehicle on the map. Players handle trenches, bridges, fortifications and reconnaissance; automatic fortification construction is not included.
+When a tactical zone is liberated, remaining robots tracked by the front are removed; your soldiers stay. Consolidate your gains with trenches, barricades, bridges and defensive positions.
 
 ## 5. Headquarters, maps and commands
 
@@ -78,7 +78,7 @@ Territorial defence (ТрО in Russian/Ukrainian interfaces) is a small local ga
 | 2 | 3 additional crates | 4 soldiers |
 | 3 | 4 additional crates | 5 soldiers |
 
-These are current settings and may be changed by the pack author. Deployment needs a free sector inside the war area, outside safe territory, and supplies in your inventory. It is not a way to buy a garrison inside enemy-controlled territory.
+Deployment needs a free sector inside the war area, outside safe territory, and supplies in your inventory. It is not a way to buy a garrison inside enemy-controlled territory.
 
 HQ+ offers missions against a mortar operator, supply unit or commander when a suitable live robot already exists nearby in the loaded war area. It does not spawn an enemy just to provide a mission. One mission can be active at a time; successful completion applies a cooldown.
 
@@ -96,19 +96,15 @@ wget run https://raw.githubusercontent.com/ZonaCZO/Military-system/main/install/
 
 Follow the repository's current instructions. Downloading requires permitted HTTP access to the address; a wireless modem handles the in-game network and does not itself enable HTTP. Coordinate the program server, accounts and `.net_config` with the host. Do not invent a new state ID to bypass an access error or publish the network password.
 
-The front map depends on the installed program version and server snapshot. It does not replace reconnaissance or guarantee every terrain symbol is accurate. FTB Quests language selection does not automatically change MSOS language.
+Use the MSOS map for shared planning and markers. Mark reconnoitred positions, crossings, bases and objectives. Refresh the map before an operation and compare it with your scouts’ observations.
 
-## 8. Quests, resources and restrictions
+## 8. Quests and resources
 
 FTB Quests is a mod guide, not a mandatory unlock system for every mechanic. With the translation package installed, Russian, Ukrainian and English follow each client's Minecraft language independently.
 
 The current book's item tasks do not consume items. Practical objectives may use manual checkmarks: obtaining a block does not prove a machine works. The authored chapters do not provide standard automatic rewards.
 
-The Nether and End are disabled. Search JEI/EMI for alternative resource-production recipes instead of planning around portals. Endermen, several ordinary hostile mobs and Cyberware mobs are disabled. Additional recipes cover medical resources and selected Cyberware components/implants.
-
-A problematic Cyberware block previously caused crashes. A full in-game fix is not confirmed. If it remains available in your beta, do not experiment in the main world without a backup; report repeated crashes to the GM.
-
-Automatic starter-bunker placement is postponed. `/starterbase` is not a required progression step. An NBT file being present does not mean the world automatically receives a starting base.
+Progression resources are gathered and produced in the Overworld. Check JEI/EMI for alternative production chains for Nether and End resources, medical supplies and Cyberware components.
 
 ## 9. Host and GM: setting up a war
 
@@ -122,10 +118,10 @@ Automatic starter-bunker placement is postponed. `/starterbase` is not a require
 
 GM mode turns off on logout, while an appointment may remain. Enable the mode again after reconnecting. The host/operator can revoke access. An RP title does not grant permissions.
 
-Remove director robots preserves territorial control; Reset war clears control, territorial garrisons, missions and front-service data and restores the initial origin. Loaded robots and war-service entities are removed. This is not a rollback of buildings/inventories and does not guarantee cleanup of every unloaded chunk. Test reset on a world copy, never use it as a refresh button.
+Remove director robots removes loaded robots while preserving territorial control. Reset war restarts the campaign: it clears control, territorial garrisons, missions and front data, restores the initial origin and removes loaded war-service entities. Buildings and inventories remain. Back up the world before resetting.
 
-## 10. Reporting beta bugs
+## 10. Preparing for an operation
 
-Include the beta version, host/guest role, button or command, reproduction steps and expected result. Attach a screenshot and fresh `logs/kubejs/server.log`, `client.log`, plus `startup.log` for loading problems; provide a crash-report for crashes. For lag, capture a spark profile while the problem is happening, not in an empty world.
+Before deployment, check weapons, ammunition, food, medicine and transport. Refresh front markers, assign an objective and a rally point. Leave defensive forces at key positions and arrange supply delivery and a withdrawal route.
 
-Remove private addresses and network passwords before sharing. Do not delete saves, change difficulty at random or reset the entire war to treat an unknown error. Preserve a reproducible example and report it to the author.
+After combat, check territorial control, reinforce your garrison and update the shared MSOS map. Liberated ground must be held: keep forward positions connected to rear-area supplies.
