@@ -8,8 +8,6 @@
 
 Cooperative survival and warfare with a dynamic front. Guides for players and the host/GM cover getting started, industry, armies, the front, HQ, missions and war setup.
 
-These guides describe the beta pack configuration prepared on 18 September 2026. Mod interactions still require in-game beta testing. The starter bunker is postponed.
-
 ## MSOS / Military-system
 
 [MSOS repository and installer](https://github.com/ZonaCZO/Military-system) · [Map setup: RU / UK / EN](https://github.com/ZonaCZO/Military-system/blob/main/docs/FRONT-MAP.md)
