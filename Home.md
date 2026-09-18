@@ -32,5 +32,4 @@ MSOS is the CC:Tweaked military computer system. The front map and shared marker
 
 - [Military-system](https://github.com/ZonaCZO/Military-system)
 - [Front map: RU / UK / EN](https://github.com/ZonaCZO/Military-system/blob/main/docs/FRONT-MAP.md)
-- [KubeJS](https://github.com/ZonaCZO/kubejs)
 
