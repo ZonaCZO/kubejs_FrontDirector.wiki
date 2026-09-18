@@ -114,7 +114,7 @@ Automatic starter-bunker placement is postponed. `/starterbase` is not a require
 
 1. Back up the world. Build or place the starting base manually.
 2. `/front hq` → Co-op → enable GM mode. The host can toggle it; the host/operator can appoint another online player using their name on Access.
-3. In the Overworld, mark two war-area corners, two safe-area corners and the enemy origin. Stand at each location and click its corresponding button. Boundaries use X/Z, not elevation.
+3. In the Overworld, mark two war-area corners, two safe-area corners and the enemy origin. Stand at each location and click its corresponding button. Boundaries use X/Z, not elevation. You can also use the map from Panoptic; I recommend it.
 4. Alternatively, use Generate around me, select size and invasion direction, then inspect Preview. This creates geometric boundaries; it does not search for cities or suitable land.
 5. Keep the origin inside the war area and outside safe territory. Leave space between base and front. Coordinates from another map do not automatically suit your world.
 6. Validate in Preview, then confirm within 10 seconds. Applying REPLACES existing boundaries rather than adding to them, and pauses the war.
