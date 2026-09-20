@@ -1,6 +1,6 @@
 # Field Manual for the Robot War
 
-[Home](Home) · [Main guide](Game-EN) · [Русский](Doctrine-RU) · [Українська](Doctrine-UK)
+[Home](Home) · [Main guide](Game-EN) · [Tactical SOP](Tactical-SOP-EN) · [Русский](Doctrine-RU) · [Українська](Doctrine-UK)
 
 This manual is written for cooperative play in modpack **86**. It helps players organize their own state and armed forces without imposing a name, government or ideology. The GM maintains the scenario and Front Director; political choices, reconnaissance, orders and the outcome of battles remain player responsibilities.
 

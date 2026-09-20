@@ -1,16 +1,22 @@
+# 86
 
+[Home / Мови / Языки](Home)
 
-[Base Wiki](Home)
-
-- [Русский](RU)
-- [Українська](UK)
-- [English](EN)
+- [Русский](Game-RU)
+- [Українська](Game-UK)
+- [English](Game-EN)
 
 ## Полевой устав / Doctrine
 
 - [Русский](Doctrine-RU)
 - [Українська](Doctrine-UK)
 - [English](Doctrine-EN)
+
+## SOP / Тактика
+
+- [Русский](Tactical-SOP-RU)
+- [Українська](Tactical-SOP-UK)
+- [English](Tactical-SOP-EN)
 
 ## MSOS
 

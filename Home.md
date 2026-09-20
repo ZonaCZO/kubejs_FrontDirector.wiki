@@ -1,8 +1,10 @@
 # 86 — Game Wiki
 
-[Русский](RU) · [Українська](UK) · [English](EN)
+[Русский](Game-RU) · [Українська](Game-UK) · [English](Game-EN)
 
 Полевой устав / Польовий статут / Field manual: [RU](Doctrine-RU) · [UK](Doctrine-UK) · [EN](Doctrine-EN)
+
+Тактические SOP / Тактичні SOP / Tactical SOP: [RU](Tactical-SOP-RU) · [UK](Tactical-SOP-UK) · [EN](Tactical-SOP-EN)
 
 Кооперативное выживание и война с динамическим фронтом. Руководства для игроков и хоста/ГМа: начало игры, промышленность, армия, фронт, штаб, задания и настройка войны.
 
