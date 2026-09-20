@@ -18,16 +18,4 @@ MSOS — комп’ютерна військова система на CC:Tweak
 
 MSOS is the CC:Tweaked military computer system. The front map and shared markers use the existing network and account login. KubeJS manages the enemy front; tactics and orders remain player-driven.
 
-# Frontline Survival
-
-[Home / Мови / Языки](Home)
-
-- [Русский](RU)
-- [Українська](UK)
-- [English](EN)
-
-## MSOS
-
-- [Military-system](https://github.com/ZonaCZO/Military-system)
-- [Front map: RU / UK / EN](https://github.com/ZonaCZO/Military-system/blob/main/docs/FRONT-MAP.md)
 
