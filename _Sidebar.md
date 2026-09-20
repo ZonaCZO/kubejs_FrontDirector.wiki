@@ -1,6 +1,6 @@
 
 
-[Languages / Мови / Языки](Home)
+[Base Wiki](Home)
 
 - [Русский](RU)
 - [Українська](UK)
