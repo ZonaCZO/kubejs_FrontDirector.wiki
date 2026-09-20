@@ -1,12 +1,15 @@
-# Frontline Survival — Game Wiki
+# 86 — Game Wiki
 
 [Русский](RU) · [Українська](UK) · [English](EN)
+
+Полевой устав / Польовий статут / Field manual: [RU](Doctrine-RU) · [UK](Doctrine-UK) · [EN](Doctrine-EN)
 
 Кооперативное выживание и война с динамическим фронтом. Руководства для игроков и хоста/ГМа: начало игры, промышленность, армия, фронт, штаб, задания и настройка войны.
 
 Кооперативне виживання та війна з динамічним фронтом. Посібники для гравців і хоста/ГМа: початок гри, промисловість, армія, фронт, штаб, завдання й налаштування війни.
 
 Cooperative survival and warfare with a dynamic front. Guides for players and the host/GM cover getting started, industry, armies, the front, HQ, missions and war setup.
+
 
 ## MSOS / Military-system
 
@@ -17,5 +20,3 @@ MSOS — компьютерная военная система на CC:Tweaked.
 MSOS — комп’ютерна військова система на CC:Tweaked. Карта фронту та спільні точки використовують наявну мережу й авторизацію. KubeJS керує ворожим фронтом; тактика та накази залишаються за гравцями.
 
 MSOS is the CC:Tweaked military computer system. The front map and shared markers use the existing network and account login. KubeJS manages the enemy front; tactics and orders remain player-driven.
-
-
