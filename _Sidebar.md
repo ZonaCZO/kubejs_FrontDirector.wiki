@@ -6,6 +6,12 @@
 - [Українська](Game-UK)
 - [English](Game-EN)
 
+## Front Director guide
+
+- [Русский](Front-Director-RU)
+- [Українська](Front-Director-UK)
+- [English](Front-Director-EN)
+
 ## Doctrine
 
 - [Русский](Doctrine-RU)
